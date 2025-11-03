@@ -15,6 +15,8 @@ This repository contains a Jupyter notebook and dataset for exploratory data ana
 ![alt text](image-1.png)
 ![alt text](image-2.png)
 ![alt text](image-3.png)
+
+
 This project performs data cleaning and exploratory analysis on Zomato restaurant data to uncover patterns in ratings, cuisines, pricing, and popular locations.
 
 Primary goals:
